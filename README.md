@@ -27,7 +27,7 @@ I run **Qodix**, a small software agency, and build business software that peopl
 | :---: | --- | --- |
 | <img src="https://qodix.tech/site-icon/icon-192.png" width="28" height="28" alt="Qodix"/> | [**Qodix**](https://qodix.tech) | My software agency |
 | <img src="https://ifdo.app/icon.png" width="28" height="28" alt="IFDO"/> | [**IFDO**](https://ifdo.app) | My own product |
-|  | [**NourishAI**](https://nourishai.online) | AI nutrition and fitness app, built at Qodix |
+| <img src="https://nourishai.online/icon.png" width="28" height="28" alt="NourishAI"/> | [**NourishAI**](https://nourishai.online) | AI nutrition and fitness app, built at Qodix |
 | <img src="https://mohamedelsawy.com/icon-dynamic" width="28" height="28" alt="Mohamed Elsawy"/> | [**Mohamed Elsawy**](https://mohamedelsawy.com) | Product catalog site for an industrial sewing machines company, built at Qodix |
 | <img src="https://factory.mekawyerp.shop/media/site/apple_touch_icon_8bK2j6h.png" width="28" height="28" alt="Factory ERP"/> | [**Factory ERP**](https://factory.mekawyerp.shop) | Web ERP for factory management |
 | <img src="https://mekawyerp.shop/favicon.ico" width="28" height="28" alt="mekawyerp.shop"/> | [**mekawyerp.shop**](https://mekawyerp.shop) | Mekawy ERP |
@@ -50,3 +50,4 @@ More at **[qodix.tech](https://qodix.tech)**.
 <p>
   <a href="https://qodix.tech"><img src="https://img.shields.io/badge/Website-qodix.tech-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
 </p>
+
